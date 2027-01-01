@@ -43,7 +43,7 @@ function App() {
       formData.append('image', image);
   
       try {
-        const response = await fetch('http://127.0.0.1:5000/v1/prediction_', {
+        const response = await fetch('http://127.0.0.1:5000/v1/prediction', {
           method: 'POST',
           body: formData
         });        
